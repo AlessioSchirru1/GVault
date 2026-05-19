@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionnaireAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aed33442512b30503272fa960ab33a9f69ba6ca3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f30e1ccc6cb3160cf372a6633e490e3e66445dcd")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionnaireAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionnaireAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
