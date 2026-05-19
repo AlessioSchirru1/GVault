@@ -1,0 +1,6 @@
+@GestionnaireAPI_HostAddress = http://localhost:5132
+
+GET {{GestionnaireAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
